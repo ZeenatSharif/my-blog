@@ -2,9 +2,8 @@
 import { useEffect, useState } from "react";
 import "./App.css";
 
-const API_URL = "http://localhost:5000/api/articles";
-const AUTH_URL = "http://localhost:5000/api/auth/login";
-
+const AUTH_URL = "https://my-blog-backend.vercel.app/api/auth/login";
+const API_URL = "https://my-blog-backend.vercel.app/api/articles";
 const categories = [
   "All",
   "Technology",
